@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make an Appointment</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f4f4f4;
+        }
+        .appointment-form {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 300px;
+        }
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            background: #007BFF;
+            color: white;
+            cursor: pointer;
+            border: none;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <form class="appointment-form" id="appointmentForm">
+        <h2>Make an Appointment</h2>
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <input type="tel" id="phone" placeholder="Your Phone" required>
+        <select id="department" required>
+            <option value="">Select Department</option>
+            <option value="eye">Eye Care</option>
+            <option value="dental">Dental</option>
+            <option value="surgery">Surgery</option>
+            <option value="diagnostic">Diagnostic Tests</option>
+            <option value="therapy">Physical Therapy</option>
+        </select>
+        <input type="date" id="date" required>
+        <input type="time" id="time" required>
+        <button type="submit">Book Appointment</button>
+    </form>
+    
+    <script>
+        document.getElementById("appointmentForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            alert("Appointment booked successfully!");
+        });
+    </script>
+</body>
+</html>
